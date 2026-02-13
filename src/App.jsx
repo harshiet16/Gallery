@@ -10,18 +10,20 @@ const App = () => {
     const response = await axios.get(
       'https://picsum.photos/v2/list?page=2&limit=30'
     )
-    setUserData(response.data)
+    setUserData(response.data) 
+    console.log(response.data)
     setLoading(false)
   }
 
 
   useEffect(() => {
+
     fetchData()
   }, [])
 
 
   return (
-    <div className='p-4 bg-black min-h-screen text-white'>
+    <div className='p-4 bg-black min-h-screen mb-0.5 text-white'>
      
 
       {loading && <p>Loading...</p>}
